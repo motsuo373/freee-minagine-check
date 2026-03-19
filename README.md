@@ -168,7 +168,7 @@ freee-check/
 | `MINAGINE_DOMAIN` | ✅ | ミナジンの契約主ドメイン |
 | `MINAGINE_LOGIN_ID` | ✅ | ミナジンのログインID |
 | `MINAGINE_PASSWORD` | ✅ | ミナジンのパスワード |
-| `SYNC_DAYS_BACK` | - | 何日前まで遡って同期するか（デフォルト: `1`） |
+| `SYNC_DAYS_BACK` | - | 今日から何日前まで遡って同期するか（デフォルト: `1` = 今日+昨日の2日分） |
 | `LOG_LEVEL` | - | ログレベル（デフォルト: `INFO`） |
 | `TOKEN_FILE_PATH` | - | トークン保存パス（デフォルト: `/data/token.json`） |
 
