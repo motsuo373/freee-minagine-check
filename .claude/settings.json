@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd /path/to/freee-check && docker compose run --rm freee-check python -m src.sync 2>&1 | logger -t freee-check"
+          }
+        ]
+      }
+    ]
+  }
+}

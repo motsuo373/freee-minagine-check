@@ -1,0 +1,21 @@
+services:
+  freee-check:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      # トークンファイルをホストにマウントして永続化
+      - ./data:/data
+    # デフォルトは前日分の同期
+    command: python -m src.sync
+
+  # 初回認証用（インタラクティブ実行）
+  auth:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./data:/data
+    stdin_open: true
+    tty: true
+    command: python -m src.auth
