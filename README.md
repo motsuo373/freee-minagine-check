@@ -158,19 +158,19 @@ freee-check/
 
 ## 環境変数リファレンス
 
-| 変数名 | 必須 | 説明 |
-|--------|------|------|
-| `FREEE_CLIENT_ID` | ✅ | freee アプリの Client ID |
-| `FREEE_CLIENT_SECRET` | ✅ | freee アプリの Client Secret |
-| `FREEE_COMPANY_ID` | ✅ | freee の会社ID |
-| `FREEE_REDIRECT_URI` | - | OAuthリダイレクトURI（デフォルト: `urn:ietf:wg:oauth:2.0:oob`） |
-| `FREEE_EMPLOYEE_ID` | - | 従業員ID（省略時はAPIで自動取得） |
-| `MINAGINE_DOMAIN` | ✅ | ミナジンの契約主ドメイン |
-| `MINAGINE_LOGIN_ID` | ✅ | ミナジンのログインID |
-| `MINAGINE_PASSWORD` | ✅ | ミナジンのパスワード |
-| `SYNC_DAYS_BACK` | - | 今日から何日前まで遡って同期するか（デフォルト: `1` = 今日+昨日の2日分） |
-| `LOG_LEVEL` | - | ログレベル（デフォルト: `INFO`） |
-| `TOKEN_FILE_PATH` | - | トークン保存パス（デフォルト: `/data/token.json`） |
+| 変数名                | 必須 | 説明                                                                     |
+| --------------------- | ---- | ------------------------------------------------------------------------ |
+| `FREEE_CLIENT_ID`     | ✅   | freee アプリの Client ID                                                 |
+| `FREEE_CLIENT_SECRET` | ✅   | freee アプリの Client Secret                                             |
+| `FREEE_COMPANY_ID`    | ✅   | freee の会社ID                                                           |
+| `FREEE_REDIRECT_URI`  | -    | OAuthリダイレクトURI（デフォルト: `urn:ietf:wg:oauth:2.0:oob`）          |
+| `FREEE_EMPLOYEE_ID`   | -    | 従業員ID（省略時はAPIで自動取得）                                        |
+| `MINAGINE_DOMAIN`     | ✅   | ミナジンの契約主ドメイン                                                 |
+| `MINAGINE_LOGIN_ID`   | ✅   | ミナジンのログインID                                                     |
+| `MINAGINE_PASSWORD`   | ✅   | ミナジンのパスワード                                                     |
+| `SYNC_DAYS_BACK`      | -    | 今日から何日前まで遡って同期するか（デフォルト: `1` = 今日+昨日の2日分） |
+| `LOG_LEVEL`           | -    | ログレベル（デフォルト: `INFO`）                                         |
+| `TOKEN_FILE_PATH`     | -    | トークン保存パス（デフォルト: `/data/token.json`）                       |
 
 ## トラブルシューティング
 
@@ -203,7 +203,10 @@ rm data/last_sync.json
 
 ## 注意事項
 
-- ミナジンのPCログ機能はオプション（月額200円/人）。利用には事前申込と設定が必要。
 - freee APIのアクセストークン有効期限は6時間。自動リフレッシュが組み込まれている。
 - 土日のPCログは自動スキップされる。
 - `data/` ディレクトリには認証トークンが含まれるため `.gitignore` で除外されている。
+
+## ライセンス
+
+[MIT License](LICENSE)
